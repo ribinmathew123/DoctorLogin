@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorLogin", "DoctorLogin\DoctorLogin.csproj", "{DAD62BE3-E955-4D83-B14D-2ED5ACEBEE27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorLoginTests", "Tests\DoctorLoginTests.csproj", "{C7A480CD-0BC8-441B-BF60-42F53FFED7A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAD62BE3-E955-4D83-B14D-2ED5ACEBEE27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAD62BE3-E955-4D83-B14D-2ED5ACEBEE27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAD62BE3-E955-4D83-B14D-2ED5ACEBEE27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAD62BE3-E955-4D83-B14D-2ED5ACEBEE27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7A480CD-0BC8-441B-BF60-42F53FFED7A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7A480CD-0BC8-441B-BF60-42F53FFED7A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7A480CD-0BC8-441B-BF60-42F53FFED7A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7A480CD-0BC8-441B-BF60-42F53FFED7A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CFD8856-1948-4B59-AFED-B1BC4AD035F9}
+	EndGlobalSection
+EndGlobal
